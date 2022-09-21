@@ -6,8 +6,8 @@ To start work on regular PC workstatin with Intel/AMD based CPUs, you'll need to
 
 1. Get PC workstation with installed Linux x86-64 Ubuntu 20.04 distribution.
 1. Install ROS 2 Galactic framework BINARY DISTRIBUTION: [https://docs.ros.org/en/galactic/Installation.html](https://docs.ros.org/en/galactic/Installation.html)
-1. Download UgCS CPM for Linux x86-64: [https://integrated.ugcs.com/downloads](https://integrated.ugcs.com/downloads)
-1. Install UgCS Skyhub firmware on your system with CPM assistance.
+1. Download Skyhub firmware app image for x86-64 Linux: https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/prerelease/skyhub-x86_64-2.14.0.2300-rc-2.14.0.AppImage
+1. Run this AppImage as regular linux application.
 1. Download UgCS Skyhub SDK debian package for Linux x86-64 from repository: [http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_amd64.deb](http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_amd64.deb)
 1. Install SDK to your system with command: `sudo dpkg -i ugcs-ugcs-skyhub-sdk_1.0.0_amd64.deb`
 
@@ -19,6 +19,7 @@ To make run you modules on target Skyhub platform you must setup cross-compile e
 
 1. Cross-build is supported on the same Linux x86-64 Ubuntu 20.04 OS as for regular x86-development. Use this OS as your base.
 1. Install ROS2 Galactic framework in the same way as you did for x86-64.
+1. Download and install Skyhub firmware for ARM64.
 1. Configure cross-compilation environment with ROS2 official instructions: [https://docs.ros.org/en/galactic/How-To-Guides/Cross-compilation.html](https://docs.ros.org/en/galactic/How-To-Guides/Cross-compilation.html)
 1. Install UgCS Skyhub SDK debian package for Linux ARM64 for your SYSROOT image from repository: [http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_arm64.deb](http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_arm64.deb)
 
