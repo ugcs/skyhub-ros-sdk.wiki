@@ -9,14 +9,14 @@ To start development work on regular PC workstatin with Intel/AMD based CPUs, yo
 
 ### Setup local Skyhub and CPM
 1. Get PC workstation with installed Linux x86-64 Ubuntu 20.04 distribution.
-1. Download Skyhub firmware app image for x86-64 Linux: https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/prerelease/skyhub-x86_64-2.14.0.2300-rc-2.14.0.AppImage
+1. Download Skyhub firmware app image for x86-64 Linux [here](https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/s/skyhub-x86_64-rc).
 1. Run this AppImage as regular linux application.
-1. Download and install CPM app image for x86-64 Linux: https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/beta/ugcs-cpm-linux-3.18.0.1050-rc-3.18.0.AppImage
+1. Download and install CPM app image for x86-64 Linux [here](https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/s/ugcs-cpm-linux-portable).
 1. Configure installed CPM to work with local Skyhub. This can be done with Settings menu and "Skyhub" selection in the drop-box. Replace IP address with "localhost" and set login/password with your credentials.
 
 ### Install ROS 2 Galactic and Skyhub SDK
 1. Install ROS 2 Galactic framework BINARY DISTRIBUTION: [https://docs.ros.org/en/galactic/Installation.html](https://docs.ros.org/en/galactic/Installation.html)
-1. Download UgCS Skyhub SDK debian package for Linux x86-64 from repository: [http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_amd64.deb](http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_amd64.deb)
+1. Download UgCS Skyhub SDK debian package for Linux x86-64 from repository: [here](http://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_amd64.deb)
 1. Install SDK to your system with command: `sudo dpkg -i ugcs-ugcs-skyhub-sdk_1.0.0_amd64.deb`
 
 ## Build examples for x86-64 platform and run them
@@ -43,7 +43,7 @@ To make run you modules on target Skyhub platform you must setup cross-compile e
 1. Install ROS2 Galactic framework in the same way as you did for x86-64.
 1. Download and install Skyhub firmware for ARM64.
 1. Configure cross-compilation environment with ROS2 official instructions: [https://docs.ros.org/en/galactic/How-To-Guides/Cross-compilation.html](https://docs.ros.org/en/galactic/How-To-Guides/Cross-compilation.html)
-1. Install UgCS Skyhub SDK debian package for Linux ARM64 for your SYSROOT image from repository: [http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_arm64.deb](http://repo.ugcs.com/repository/apt-test/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_arm64.deb)
+1. Install UgCS Skyhub SDK debian package for Linux ARM64 for your SYSROOT image from repository: [here](http://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.0.0_arm64.deb)
 
 ## Building examples
 
