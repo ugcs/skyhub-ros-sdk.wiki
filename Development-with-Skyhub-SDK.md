@@ -36,7 +36,7 @@ These steps to build examples from this repository.
 Then build process complete, your module will be in ./install/skyhub_aeris_strato/ directory.
 
 You may source it for your workspace and run with regular ROS2 command: `ros2 run skyhub_aeris_strato aeris-strato-driver`
-Or copy in into /var/skyhub/modules directory and follow "First Steps" tutorial to run under Skyhub orchestration.
+Or copy in into /var/skyhub/modules directory and follow ["First Steps"](https://github.com/ugcs/skyhub-ros-sdk/wiki/First-steps-with-Skyhub-SDK) tutorial to run under Skyhub orchestration.
 
 ## Build environment setup for ARM64 platform
 
