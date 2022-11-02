@@ -6,7 +6,7 @@ Only Skyhub v3 provides support for ROS2 framework. If you are the user of Skyhu
 
 Minimal Skyhub v3 firmware version with ROS2 support is 2.14.0. This firmare shipped with UgCS Custom Payload Monitor (CPM) software version 3.18.0 and above. So, the first step is to download and install latest version of CPM:
 
-1. Download CPM bundle from here: https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/beta/ugcs-cpm-windows-3.18.0.1046-rc-3.18.0.exe
+1. Download CPM bundle from here: https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/beta/ugcs-cpm-windows-3.18.0.1058-rc-3.18.0.exe
 1. Uninstall previous version of CPM or install new version to the separate directory.
 1. Launch new CPM after installation.
 
