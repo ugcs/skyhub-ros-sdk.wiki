@@ -13,7 +13,7 @@ To start development work on regular PC workstatin with Intel/AMD based CPUs, yo
 1. Run this AppImage as regular linux application:
 1. Create directory where log files will be generated: `mkdir -i ~/skyhub/logs` for example
 1. Configuration file will be placed into ~/skyhub.
-1. Run: `kyhub-x86_64-2.14.0.2300-rc-2.14.0.AppImage -l ~/skyhub/logs -c ~/skyhub/skyhub.conf`
+1. Run: `skyhub-x86_64-2.14.0.2313-rc-2.14.0.AppImage -l ~/skyhub/logs -c ~/skyhub/skyhub.conf`
 1. Download and install CPM app image for x86-64 Linux [here](https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/s/ugcs-cpm-linux-portable).
 1. Configure installed CPM to work with local Skyhub. This can be done with Settings menu and "Skyhub" selection in the drop-box. Replace IP address with "localhost" and set login/password with your credentials.
 
