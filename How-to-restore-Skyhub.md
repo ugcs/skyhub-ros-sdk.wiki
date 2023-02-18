@@ -37,7 +37,7 @@ This step will take some time.
 * Connect Wifi network "_Skyhub Rescue_" with your workstation. Wifi key is "_12341234_".
 * Connect Skyhub device with your SSH client. The IP is _192.168.4.1_. Username:_skyhub_. Password:_rescue_.
 
-### Run recovery script
+## Run recovery script
 * Execute recovery script with such command: _sudo ./restore-default.sh_
 * This script will do most of it work at his own, but will ask for Serial Number. This SN is a 6-digits code which may be found on the case of your device.
 * After script execution complete, you should do:
