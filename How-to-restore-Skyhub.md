@@ -1,6 +1,6 @@
 # Overview
 Sometimes the Skyhub may stop booting due to development version use, hardware failure, or broken update. After debugging your software pieces, you may also wish to bring it back to the default state.
-It's always possible to reset the whole memory of the Skyhub device to the latest firmware version if you have a **modern** version of the device.
+It's always possible to reset the whole memory of the Skyhub device to the latest firmware version if you have a **modern** revision of the device.
 
 While it's recommended to use a CPM installer to update the firmware version and keep your data, it may be handy to have a full restore procedure.
 
