@@ -1,5 +1,5 @@
 # Overview
-Sometimes Skyhub may stop to boot due development version use, hardware failure or broken update. You may also wish to bring it back to default state after debugging of your own software pieces.
+Sometimes the Skyhub may stop to boot due to development version use, hardware failure or broken update. You may also wish to bring it back to default state after debugging of your own software pieces.
 It's always possible to reset the whole memory of Skyhub device to the latest firmware version if you have a **modern** version of the device.
 
 While it's recommended to use CPM installer to update firmware version and keep your data, it may be handy to have a full restore procedure.
@@ -11,7 +11,7 @@ To restore Skyhub you will need:
 * USB flash drive 4+Gb with a USB-A connector
 * Laptop or workstation able to connect WiFi network
 * SSH client software (depends on OS of your workstation)
-* Raspberry Pi imager software (or any over software able to write images to the USB flash driver)
+* Raspberry Pi imager software (or any over software able to write images to the USB flash drive)
 * High speed Internet to download recovery image
 
 # Recovery procedure steps
@@ -19,11 +19,11 @@ To restore Skyhub you will need:
 You'll need to download up-to-date [recovery image](https://s3.eu-west-1.amazonaws.com/integrated.ugcs.com/skyhub_images/v3/skyhub-rescue.img.gz) from SPH web site. It's public and free.
 
 ## Place image on the USB flash drive
-* Install Raspberry PI imager on your workstation.
-* Plug-in USB flash drive into USB port of workstation. **Remember, all it's data will be erased.**
+* Install Raspberry PI imager on your workstation. You may find it [here](https://www.raspberrypi.com/software/).
+* Plug-in USB flash drive into USB port of the workstation. **Remember, all data on the flash drive will be erased.**
 * Run Raspberry imager.
 * Press "Choose Storage" button and select your flash drive.
-* Press "Choose OS" button. Then select "Custom image". Select the image you downloaded before (skyhub-rescue.img.gz file).
+* Press "Choose OS" button. Then select "Custom image". Select the image you downloaded before (_skyhub-rescue.img.gz_ file).
 * Press "Write" button to put the image on the flash.
 
 This step will take some time.
@@ -39,7 +39,7 @@ This step will take some time.
 
 ## Run recovery script
 * Execute recovery script with such command: _sudo ./restore-default.sh_
-* This script will do most of it work at his own, but will ask for Serial Number. This SN is a 6-digits code which may be found on the case of your device.
+* This script will do most of its work at its own, but will ask for Serial Number. This SN is a 6-digits code which may be found on the case of your device.
 * After script execution complete, you should do:
   * Power off Skyhub device.
   * Remove bootable USB flash from Skyhub port.
