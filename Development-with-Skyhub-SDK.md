@@ -4,15 +4,15 @@ This is a quick guideline how to build ROS-based examples to run with Skyhub ser
 
 To start development work on regular PC workstatin with Intel/AMD based CPUs, you'll need:
 
-1. Setup Ubuntu Linux 20.04 Operation system.
-1. Setup ROS 2 Galactic packages.
+1. Setup Ubuntu Linux 22.04 Operation system.
+1. Setup ROS 2 Humble packages.
 1. Setup Skyhub SDK package.
 
 ### Setup local Skyhub workspace
-1. Get PC workstation with installed Linux x86-64 Ubuntu 20.04 distribution.
+1. Get PC workstation with installed Linux x86-64 Ubuntu 22.04 distribution.
 1. Install ROS 2 Humble using apt package manager: `sudo apt-get install ros2-base`.
 1. Download Skyhub SDK package from [here](https://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.5.0.474_amd64.deb).
-1. Install SDK using this command: `sudo dpkg -i ugcs-skyhub-sdk_1.4.0.395_amd64.deb`
+1. Install SDK using this command: `sudo dpkg -i ugcs-skyhub-sdk_1.5.0.474_amd64.deb`
 
 ## Build examples for x86-64 platform and run them
 
@@ -21,7 +21,7 @@ These steps to build examples from this repository.
 
 1. Clone this repository on you build workstation: `git clone git@github.com:ugcs/skyhub-ros-sdk.git`
 1. Change directory to the package you want to build: `cd skyhub-ros-sdk`
-1. Source you workspace with ROS2 Galactic framework: `source /opt/ros/galactic/setup.bash`
+1. Source you workspace with ROS2 humble framework: `source /opt/ros/humble/setup.bash`
 1. Source you workspace with Skyhub SDK: `source /opt/ugcs/skyhub-ros/local_setup.bash`
 1. Now build the sample with colcon: `colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release`
 
@@ -54,7 +54,7 @@ Now run the built module (mouse-log for example):
 
 To make run you modules on target Skyhub platform you must use cross-compile environment. We provide the docker container which contains the required toolchain.
 
-1. Cross-build is supported on the same Linux x86-64 Ubuntu 20.04 OS as for regular x86-development. Use this OS as your base.
+1. Cross-build is supported on the same Linux x86-64 Ubuntu 22.04 OS as for regular x86-development. Use this OS as your base.
 1. Pull the docker image, suited for the used SDK version (1.4): `docker pull ugcs/skyhub-ros-drivers:sdk-1.5`
 1. Run the contaier: `docker run -it -d --name driver-build-container `ugcs/skyhub-ros-drivers:sdk-1.5 /bin/bash`
 1. Copy the desired package to build into the running contaier: `docker cp ~/skyhub-ros-sdk/skyhub_demo driver-build-container:/root/`
