@@ -55,8 +55,8 @@ Now run the built module (mouse-log for example):
 To make run you modules on target Skyhub platform you must use cross-compile environment. We provide the docker container which contains the required toolchain.
 
 1. Cross-build is supported on the same Linux x86-64 Ubuntu 20.04 OS as for regular x86-development. Use this OS as your base.
-1. Pull the docker image, suited for the used SDK version (1.4): `docker pull ugcs/skyhub-ros-drivers:sdk-1.4`
-1. Run the contaier: `docker run -it -d --name driver-build-container `ugcs/skyhub-ros-drivers:sdk-1.4 /bin/bash`
+1. Pull the docker image, suited for the used SDK version (1.4): `docker pull ugcs/skyhub-ros-drivers:sdk-1.5`
+1. Run the contaier: `docker run -it -d --name driver-build-container `ugcs/skyhub-ros-drivers:sdk-1.5 /bin/bash`
 1. Copy the desired package to build into the running contaier: `docker cp ~/skyhub-ros-sdk/skyhub_demo driver-build-container:/root/`
 1. Connect to the target container: `docker attach driver-build-container`
 1. Inside the container set the target platform: `export DESKTOP_ARCH=arm64 && export UBUNTU_NAME=hirsute`
