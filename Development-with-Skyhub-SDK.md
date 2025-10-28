@@ -11,7 +11,7 @@ To start development work on regular PC workstatin with Intel/AMD based CPUs, yo
 ### Setup local Skyhub workspace
 1. Get PC workstation with installed Linux x86-64 Ubuntu 20.04 distribution.
 1. Install ROS 2 Humble using apt package manager: `sudo apt-get install ros2-base`.
-1. Download Skyhub SDK package from [here](https://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.4.0.395_amd64.deb).
+1. Download Skyhub SDK package from [here](https://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.5.0.474_amd64.deb).
 1. Install SDK using this command: `sudo dpkg -i ugcs-skyhub-sdk_1.4.0.395_amd64.deb`
 
 ## Build examples for x86-64 platform and run them
