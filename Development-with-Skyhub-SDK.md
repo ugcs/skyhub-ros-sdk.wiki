@@ -10,9 +10,10 @@ To start development work on regular PC workstatin with Intel/AMD based CPUs, yo
 
 ### Setup local Skyhub workspace
 1. Get PC workstation with installed Linux x86-64 Ubuntu 22.04 distribution.
-1. Install ROS 2 Humble using apt package manager: `sudo apt-get install ros2-base`.
-1. Download Skyhub SDK package from [here](https://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.5.0.474_amd64.deb).
-1. Install SDK using this command: `sudo dpkg -i ugcs-skyhub-sdk_1.5.0.474_amd64.deb`
+1. Install ROS 2 Humble using apt package manager: `sudo apt-get install ros-humble-ros-base`.
+1. Install required tools using apt package manager: `sudo apt-get install git cmake curl gnupg2 lsb-release wget tar libasio-dev python3-colcon-common-extensions libpython3.10-dev python3-dev`
+1. Download Skyhub SDK package from [here](https://repo.ugcs.com/repository/ugcs-skyhub/pool/u/ugcs-skyhub-sdk/ugcs-skyhub-sdk_1.6.0.484_amd64.deb).
+1. Install SDK using this command: `sudo dpkg -i ugcs-skyhub-sdk_1.6.0.484_amd64.deb`
 
 ## Build examples for x86-64 platform and run them
 
@@ -23,32 +24,15 @@ These steps to build examples from this repository.
 1. Change directory to the package you want to build: `cd skyhub-ros-sdk`
 1. Source you workspace with ROS2 humble framework: `source /opt/ros/humble/setup.bash`
 1. Source you workspace with Skyhub SDK: `source /opt/ugcs/skyhub-ros/local_setup.bash`
-1. Now build the sample with colcon: `colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release`
+1. Now build the sample with colcon: `colcon build --event-handlers console_direct+ --cmake-args -DCMAKE_BUILD_TYPE=Release -DCMAKE_VERBOSE_MAKEFILE:BOOL=ON`
 
 Then build process complete, your module will be in ./install/skyhub_demo/ directory.
-
-To be able to run the the sample you need two running "core" modules:
-1. Skyhub gateway to provide an access to the configuration.
-1. Skyhub log manager for the managed CSV logs.
-
-First, create directories where log files and configuration will be placed: `mkdir -p ~/skyhub/logs` for example.
-Copy sample support/skyhub.conf file into ~/skyhub/
-
-Run these modules in the separate console, first sourced the environment:
-
-`source /opt/ros/galactic/setup.bash`
-
-`source /opt/ugcs/skyhub-ros/local_setup.bash`
-
-`/opt/ugcs/skyhub-ros/ugcs_skyhub/lib/ugcs_skyhub/test_gateway -c ~/skyhub/skyhub.conf -l ~/skyhub/logs &`
-
-`/opt/ugcs/skyhub-ros/ugcs_skyhub/lib/ugcs_skyhub/log_manager &`
 
 To be able to run mouse-log example, you may need to adjust the access rights:
 `sudo chmod 666 /dev/input/mouse0`
 
 Now run the built module (mouse-log for example):
-`~/skyhub-ros-sdk/install/skyhub_demo/lib/skyhub_demo/mouse-log`
+`SKYHUB_CONFIG_FILE=./skyhub.conf ~/skyhub-ros-sdk/install/skyhub_demo/lib/skyhub_demo/mouse-log`
 
 ## Build environment setup for ARM64 platform
 
